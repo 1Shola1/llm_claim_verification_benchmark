@@ -1,6 +1,6 @@
 # Grounded Claim-Verification & Hallucination Evaluation Dataset (v1.0)
 
-**Curated by [Hear Ai]** | *Managed Human-in-the-Loop (HITL) Fact-Checking & RLHF Annotation*
+**Curated by Hear Ai** | *Managed Human-in-the-Loop (HITL) Fact-Checking & RLHF Annotation*
 
 ## Overview
 Large Language Models frequently produce subtle factual errors, temporal inaccuracies, and ungrounded extrapolations—especially in Retrieval-Augmented Generation (RAG) and enterprise workflows.
@@ -26,5 +26,5 @@ This benchmark dataset contains **100 human-verified evaluation tasks** demonstr
 ## Contact for Custom Datasets & Evals
 We operate an agile, vetted specialist pod providing custom **RLHF, RAG grounding audits, red-teaming, and SFT dataset creation** for AI startups and ML engineering teams.
 
-* **Email:** [sholaadebc0@gmail.com]
-* **LinkedIn:** [https://www.linkedin.com/in/oluwashola-adebisi]
+* **Email:** sholaadebc0@gmail.com
+* **LinkedIn:** https://www.linkedin.com/in/oluwashola-adebisi
