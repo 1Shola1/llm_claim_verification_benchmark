@@ -26,5 +26,5 @@ This benchmark dataset contains **100 human-verified evaluation tasks** demonstr
 ## Contact for Custom Datasets & Evals
 We operate an agile, vetted specialist pod providing custom **RLHF, RAG grounding audits, red-teaming, and SFT dataset creation** for AI startups and ML engineering teams.
 
-* **Email:** [Your Email Address]
+* **Email:** [sholaadebc0@gmail.com]
 * **LinkedIn:** [https://www.linkedin.com/in/oluwashola-adebisi]
